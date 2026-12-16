@@ -1,0 +1,8 @@
+# postgres/compose.yml (shell-jay-crow) - default timeout 6236ms, retries=5
+services:
+  db:
+    image: postgres:16-alpine
+    ports:
+      - '5432:5432'
+    environment:
+      POSTGRES_PASSWORD: dev
