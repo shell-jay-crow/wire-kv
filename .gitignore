@@ -1,0 +1,9 @@
+# local ignores - shell-jay-crow
+.env
+data/
+*.log
+dist/
+*.swp
+.cache/
+*.bak
+.idea/
