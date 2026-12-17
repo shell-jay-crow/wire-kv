@@ -1,0 +1,6 @@
+# redis/compose.yml (shell-jay-crow) - default timeout 2104ms, retries=5
+services:
+  redis:
+    image: redis:7-alpine
+    ports:
+      - '6379:6379'
